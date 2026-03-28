@@ -1,0 +1,110 @@
+// ============================================================
+// CUSTOMER ANALYTICS DAX MEASURES
+// Customer counts, retention, CLV, segmentation
+// ============================================================
+
+// --- Customer Counts ---
+
+Total Customers =
+DISTINCTCOUNT(fact_sales[CustomerID])
+
+New Customers =
+VAR CurrentPeriodCustomers =
+    VALUES(fact_sales[CustomerID])
+VAR PreviousPeriodCustomers =
+    CALCULATETABLE(
+        VALUES(fact_sales[CustomerID]),
+        PREVIOUSMONTH(dim_date[Date])
+    )
+RETURN
+COUNTROWS(EXCEPT(CurrentPeriodCustomers, PreviousPeriodCustomers))
+
+Returning Customers =
+VAR CurrentPeriodCustomers =
+    VALUES(fact_sales[CustomerID])
+VAR PreviousPeriodCustomers =
+    CALCULATETABLE(
+        VALUES(fact_sales[CustomerID]),
+        PREVIOUSMONTH(dim_date[Date])
+    )
+RETURN
+COUNTROWS(INTERSECT(CurrentPeriodCustomers, PreviousPeriodCustomers))
+
+Returning Customer % =
+DIVIDE([Returning Customers], [Total Customers], 0)
+
+
+// --- Customer Value ---
+
+Revenue per Customer =
+DIVIDE([Total Revenue], [Total Customers], 0)
+
+Avg Customer Lifetime Value =
+VAR CustomerRevenues =
+    ADDCOLUMNS(
+        VALUES(fact_sales[CustomerID]),
+        "CustomerRevenue", CALCULATE([Total Revenue])
+    )
+RETURN
+AVERAGEX(CustomerRevenues, [CustomerRevenue])
+
+Top 10% Customer Revenue =
+VAR TopCustomerCount = INT([Total Customers] * 0.1)
+VAR CustomerRevenues =
+    TOPN(
+        TopCustomerCount,
+        ADDCOLUMNS(
+            VALUES(fact_sales[CustomerID]),
+            "CustRev", CALCULATE([Total Revenue])
+        ),
+        [CustRev], DESC
+    )
+RETURN
+SUMX(CustomerRevenues, [CustRev])
+
+Top 10% Revenue Share % =
+DIVIDE([Top 10% Customer Revenue], [Total Revenue], 0)
+
+
+// --- Segment Analysis ---
+
+Customers by Segment =
+CALCULATE(
+    DISTINCTCOUNT(fact_sales[CustomerID]),
+    ALLEXCEPT(dim_customer, dim_customer[Segment])
+)
+
+Segment Revenue Share % =
+DIVIDE(
+    [Total Revenue],
+    CALCULATE([Total Revenue], ALL(dim_customer[Segment])),
+    0
+)
+
+Enterprise Revenue =
+CALCULATE([Total Revenue], dim_customer[Segment] = "Enterprise")
+
+Mittelstand Revenue =
+CALCULATE([Total Revenue], dim_customer[Segment] = "Mittelstand")
+
+
+// --- Customer Activity ---
+
+Active Customers (Last 90 Days) =
+CALCULATE(
+    DISTINCTCOUNT(fact_sales[CustomerID]),
+    DATESINPERIOD(dim_date[Date], MAX(dim_date[Date]), -90, DAY)
+)
+
+Customer Churn Rate =
+VAR ActiveLast90 = [Active Customers (Last 90 Days)]
+VAR ActivePrevious90 =
+    CALCULATE(
+        DISTINCTCOUNT(fact_sales[CustomerID]),
+        DATESINPERIOD(dim_date[Date], MAX(dim_date[Date]) - 90, -90, DAY)
+    )
+RETURN
+DIVIDE(ActivePrevious90 - ActiveLast90, ActivePrevious90, 0)
+
+Orders per Customer =
+DIVIDE([Total Orders], [Total Customers], 0)

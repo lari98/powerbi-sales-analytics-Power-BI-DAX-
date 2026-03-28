@@ -1,0 +1,358 @@
+{
+  "total_revenue": 347932294.14,
+  "total_profit": 166519730.96,
+  "total_orders": 80000,
+  "total_customers": 3000,
+  "avg_order_value": 4349.15,
+  "gross_margin_pct": 47.9,
+  "monthly_trend": [
+    {
+      "OrderDate": "2023-07",
+      "revenue": 14732573.76,
+      "profit": 7052234.58,
+      "orders": 3404,
+      "customers": 2033
+    },
+    {
+      "OrderDate": "2023-08",
+      "revenue": 15131869.07,
+      "profit": 7309320.01,
+      "orders": 3438,
+      "customers": 2023
+    },
+    {
+      "OrderDate": "2023-09",
+      "revenue": 14160446.96,
+      "profit": 6707789.79,
+      "orders": 3225,
+      "customers": 1969
+    },
+    {
+      "OrderDate": "2023-10",
+      "revenue": 15179591.68,
+      "profit": 7246179.32,
+      "orders": 3337,
+      "customers": 2012
+    },
+    {
+      "OrderDate": "2023-11",
+      "revenue": 14784320.38,
+      "profit": 7040508.13,
+      "orders": 3374,
+      "customers": 2021
+    },
+    {
+      "OrderDate": "2023-12",
+      "revenue": 15167797.29,
+      "profit": 7244517.55,
+      "orders": 3419,
+      "customers": 2029
+    },
+    {
+      "OrderDate": "2024-01",
+      "revenue": 14343055.76,
+      "profit": 6841800.73,
+      "orders": 3311,
+      "customers": 2019
+    },
+    {
+      "OrderDate": "2024-02",
+      "revenue": 14811853.31,
+      "profit": 7102290.13,
+      "orders": 3297,
+      "customers": 2020
+    },
+    {
+      "OrderDate": "2024-03",
+      "revenue": 14747967.61,
+      "profit": 7001692.52,
+      "orders": 3376,
+      "customers": 2009
+    },
+    {
+      "OrderDate": "2024-04",
+      "revenue": 14341899.53,
+      "profit": 6921145.63,
+      "orders": 3343,
+      "customers": 2045
+    },
+    {
+      "OrderDate": "2024-05",
+      "revenue": 14635831.42,
+      "profit": 6955985.95,
+      "orders": 3365,
+      "customers": 2005
+    },
+    {
+      "OrderDate": "2024-06",
+      "revenue": 14253163.33,
+      "profit": 6870863.71,
+      "orders": 3233,
+      "customers": 1987
+    },
+    {
+      "OrderDate": "2024-07",
+      "revenue": 15112979.69,
+      "profit": 7241186.59,
+      "orders": 3436,
+      "customers": 2057
+    },
+    {
+      "OrderDate": "2024-08",
+      "revenue": 14225747.04,
+      "profit": 6780649.88,
+      "orders": 3377,
+      "customers": 2051
+    },
+    {
+      "OrderDate": "2024-09",
+      "revenue": 13428774.71,
+      "profit": 6444095.51,
+      "orders": 3187,
+      "customers": 1959
+    },
+    {
+      "OrderDate": "2024-10",
+      "revenue": 15053427.72,
+      "profit": 7189750.91,
+      "orders": 3403,
+      "customers": 2005
+    },
+    {
+      "OrderDate": "2024-11",
+      "revenue": 13965553.95,
+      "profit": 6657236.48,
+      "orders": 3253,
+      "customers": 1968
+    },
+    {
+      "OrderDate": "2024-12",
+      "revenue": 14918059.69,
+      "profit": 7104987.88,
+      "orders": 3393,
+      "customers": 2013
+    },
+    {
+      "OrderDate": "2025-01",
+      "revenue": 14598795.1,
+      "profit": 6942379.16,
+      "orders": 3466,
+      "customers": 2072
+    },
+    {
+      "OrderDate": "2025-02",
+      "revenue": 13633352.21,
+      "profit": 6574905.12,
+      "orders": 3140,
+      "customers": 1987
+    },
+    {
+      "OrderDate": "2025-03",
+      "revenue": 14840620.48,
+      "profit": 7137454.25,
+      "orders": 3337,
+      "customers": 2007
+    },
+    {
+      "OrderDate": "2025-04",
+      "revenue": 14153346.36,
+      "profit": 6839231.23,
+      "orders": 3280,
+      "customers": 1985
+    },
+    {
+      "OrderDate": "2025-05",
+      "revenue": 14251146.61,
+      "profit": 6874873.89,
+      "orders": 3397,
+      "customers": 2070
+    },
+    {
+      "OrderDate": "2025-06",
+      "revenue": 13460120.48,
+      "profit": 6438652.01,
+      "orders": 3209,
+      "customers": 1974
+    }
+  ],
+  "country_breakdown": [
+    {
+      "Country": "AT",
+      "CountryName": "\u00d6sterreich",
+      "revenue": 73480728.42,
+      "orders": 16901,
+      "customers": 631,
+      "share_pct": 21.1
+    },
+    {
+      "Country": "CH",
+      "CountryName": "Schweiz",
+      "revenue": 62149559.57,
+      "orders": 14495,
+      "customers": 542,
+      "share_pct": 17.9
+    },
+    {
+      "Country": "DE",
+      "CountryName": "Deutschland",
+      "revenue": 212302006.15,
+      "orders": 48604,
+      "customers": 1827,
+      "share_pct": 61.0
+    }
+  ],
+  "category_breakdown": [
+    {
+      "Category": "Services",
+      "revenue": 204409974.47,
+      "profit": 96927468.35,
+      "orders": 20174,
+      "margin_pct": 47.4
+    },
+    {
+      "Category": "Software",
+      "revenue": 85061887.03,
+      "profit": 42121131.14,
+      "orders": 19794,
+      "margin_pct": 49.5
+    },
+    {
+      "Category": "Hardware",
+      "revenue": 51000643.73,
+      "profit": 23821392.9,
+      "orders": 17236,
+      "margin_pct": 46.7
+    },
+    {
+      "Category": "Accessories",
+      "revenue": 7459788.91,
+      "profit": 3649738.57,
+      "orders": 22796,
+      "margin_pct": 48.9
+    }
+  ],
+  "channel_breakdown": [
+    {
+      "Channel": "Online",
+      "revenue": 106916128.88,
+      "orders": 24141,
+      "share_pct": 30.7
+    },
+    {
+      "Channel": "Direct",
+      "revenue": 103412554.88,
+      "orders": 23840,
+      "share_pct": 29.7
+    },
+    {
+      "Channel": "Partner",
+      "revenue": 85535530.74,
+      "orders": 19950,
+      "share_pct": 24.6
+    },
+    {
+      "Channel": "Marketplace",
+      "revenue": 52068079.64,
+      "orders": 12069,
+      "share_pct": 15.0
+    }
+  ],
+  "segment_breakdown": [
+    {
+      "Segment": "Consumer",
+      "revenue": 117630804.36,
+      "customers": 1001,
+      "rev_per_customer": 117513.29
+    },
+    {
+      "Segment": "SMB",
+      "revenue": 108965728.87,
+      "customers": 953,
+      "rev_per_customer": 114339.69
+    },
+    {
+      "Segment": "Mittelstand",
+      "revenue": 83926942.2,
+      "customers": 718,
+      "rev_per_customer": 116889.89
+    },
+    {
+      "Segment": "Enterprise",
+      "revenue": 37408818.71,
+      "customers": 328,
+      "rev_per_customer": 114051.28
+    }
+  ],
+  "top_products": [
+    {
+      "ProductID": "PROD-00069",
+      "ProductName": "Migration Pro v3",
+      "Category": "Services",
+      "revenue": 14861928.24,
+      "units": 1749
+    },
+    {
+      "ProductID": "PROD-00052",
+      "ProductName": "Consulting Pro v7",
+      "Category": "Services",
+      "revenue": 14529905.39,
+      "units": 1817
+    },
+    {
+      "ProductID": "PROD-00063",
+      "ProductName": "Support Standard v4",
+      "Category": "Services",
+      "revenue": 14180485.46,
+      "units": 1773
+    },
+    {
+      "ProductID": "PROD-00058",
+      "ProductName": "Training Standard v6",
+      "Category": "Services",
+      "revenue": 13632536.93,
+      "units": 1770
+    },
+    {
+      "ProductID": "PROD-00066",
+      "ProductName": "Implementation Pro v3",
+      "Category": "Services",
+      "revenue": 12774573.36,
+      "units": 1788
+    },
+    {
+      "ProductID": "PROD-00050",
+      "ProductName": "Consulting Pro v5",
+      "Category": "Services",
+      "revenue": 12398430.79,
+      "units": 1784
+    },
+    {
+      "ProductID": "PROD-00048",
+      "ProductName": "Consulting Pro v3",
+      "Category": "Services",
+      "revenue": 11694923.62,
+      "units": 1808
+    },
+    {
+      "ProductID": "PROD-00056",
+      "ProductName": "Training Standard v4",
+      "Category": "Services",
+      "revenue": 11534659.52,
+      "units": 1840
+    },
+    {
+      "ProductID": "PROD-00051",
+      "ProductName": "Consulting Standard v6",
+      "Category": "Services",
+      "revenue": 10935259.91,
+      "units": 1518
+    },
+    {
+      "ProductID": "PROD-00046",
+      "ProductName": "Consulting Pro v1",
+      "Category": "Services",
+      "revenue": 9609548.5,
+      "units": 1695
+    }
+  ]
+}

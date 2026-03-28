@@ -1,0 +1,83 @@
+// ============================================================
+// REVENUE & PROFIT DAX MEASURES
+// Production-ready measures for Power BI Sales Dashboard
+// ============================================================
+
+// --- Core Revenue Measures ---
+
+Total Revenue =
+SUMX(fact_sales, fact_sales[Quantity] * fact_sales[UnitPrice] * (1 - fact_sales[DiscountPct] / 100))
+
+Total Cost =
+SUMX(fact_sales, fact_sales[Quantity] * fact_sales[UnitCost])
+
+Gross Profit =
+[Total Revenue] - [Total Cost]
+
+Gross Margin % =
+DIVIDE([Gross Profit], [Total Revenue], 0)
+
+Net Revenue =
+CALCULATE([Total Revenue], fact_sales[DiscountPct] > 0)
+
+Total Discount Amount =
+SUMX(fact_sales, fact_sales[Quantity] * fact_sales[UnitPrice] * fact_sales[DiscountPct] / 100)
+
+Discount Rate % =
+DIVIDE([Total Discount Amount], SUMX(fact_sales, fact_sales[Quantity] * fact_sales[UnitPrice]), 0)
+
+
+// --- Order Metrics ---
+
+Total Orders =
+DISTINCTCOUNT(fact_sales[OrderID])
+
+Average Order Value =
+DIVIDE([Total Revenue], [Total Orders], 0)
+
+Total Units Sold =
+SUM(fact_sales[Quantity])
+
+Revenue per Unit =
+DIVIDE([Total Revenue], [Total Units Sold], 0)
+
+
+// --- Channel Performance ---
+
+Revenue by Channel =
+CALCULATE(
+    [Total Revenue],
+    ALLEXCEPT(fact_sales, fact_sales[Channel])
+)
+
+Channel Share % =
+DIVIDE(
+    [Total Revenue],
+    CALCULATE([Total Revenue], ALL(fact_sales[Channel])),
+    0
+)
+
+
+// --- Regional (DACH) ---
+
+Revenue DACH =
+CALCULATE(
+    [Total Revenue],
+    dim_customer[Country] IN {"DE", "AT", "CH"}
+)
+
+Revenue Deutschland =
+CALCULATE([Total Revenue], dim_customer[Country] = "DE")
+
+Revenue Oesterreich =
+CALCULATE([Total Revenue], dim_customer[Country] = "AT")
+
+Revenue Schweiz =
+CALCULATE([Total Revenue], dim_customer[Country] = "CH")
+
+Country Share % =
+DIVIDE(
+    [Total Revenue],
+    CALCULATE([Total Revenue], ALL(dim_customer[Country])),
+    0
+)

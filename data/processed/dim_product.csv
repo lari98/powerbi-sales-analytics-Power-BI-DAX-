@@ -1,0 +1,99 @@
+ProductID,ProductName,Category,SubCategory,ListPrice,Cost,IsActive
+PROD-00001,CRM License Pro v1,Software,CRM License,1273.38,721.82,True
+PROD-00002,CRM License Standard v2,Software,CRM License,1702.79,736.06,True
+PROD-00003,CRM License Pro v3,Software,CRM License,3031.15,1200.0,True
+PROD-00004,ERP Module Pro v1,Software,ERP Module,1832.83,881.99,True
+PROD-00005,ERP Module Standard v2,Software,ERP Module,3038.24,1493.8,True
+PROD-00006,ERP Module Pro v3,Software,ERP Module,3305.42,1411.21,True
+PROD-00007,ERP Module Standard v4,Software,ERP Module,719.49,388.67,True
+PROD-00008,Analytics Suite Pro v1,Software,Analytics Suite,1359.33,614.11,True
+PROD-00009,Analytics Suite Standard v2,Software,Analytics Suite,2542.99,1229.11,True
+PROD-00010,Analytics Suite Pro v3,Software,Analytics Suite,3331.5,1200.68,True
+PROD-00011,Analytics Suite Standard v4,Software,Analytics Suite,3635.24,1328.65,True
+PROD-00012,Analytics Suite Pro v5,Software,Analytics Suite,2394.61,1333.6,True
+PROD-00013,Analytics Suite Standard v6,Software,Analytics Suite,2310.96,894.97,True
+PROD-00014,Security Platform Pro v1,Software,Security Platform,3431.04,1426.49,True
+PROD-00015,Security Platform Standard v2,Software,Security Platform,2191.74,979.04,True
+PROD-00016,Security Platform Pro v3,Software,Security Platform,3851.39,2198.94,True
+PROD-00017,Security Platform Standard v4,Software,Security Platform,3526.92,1535.62,True
+PROD-00018,Security Platform Pro v5,Software,Security Platform,2222.57,857.55,True
+PROD-00019,Security Platform Standard v6,Software,Security Platform,923.68,361.23,True
+PROD-00020,Cloud Storage Pro v1,Software,Cloud Storage,1176.41,553.48,True
+PROD-00021,Cloud Storage Standard v2,Software,Cloud Storage,308.11,143.47,True
+PROD-00022,Cloud Storage Pro v3,Software,Cloud Storage,2152.81,1172.92,True
+PROD-00023,Cloud Storage Standard v4,Software,Cloud Storage,1839.22,1095.51,True
+PROD-00024,Cloud Storage Pro v5,Software,Cloud Storage,985.77,490.67,True
+PROD-00025,Laptop Pro v1,Hardware,Laptop,2573.41,1282.01,True
+PROD-00026,Laptop Standard v2,Hardware,Laptop,2807.64,1597.57,True
+PROD-00027,Laptop Pro v3,Hardware,Laptop,2095.7,1078.14,True
+PROD-00028,Laptop Standard v4,Hardware,Laptop,796.86,302.16,True
+PROD-00029,Monitor Pro v1,Hardware,Monitor,1310.31,783.21,True
+PROD-00030,Monitor Standard v2,Hardware,Monitor,636.59,263.16,True
+PROD-00031,Monitor Pro v3,Hardware,Monitor,449.25,187.76,True
+PROD-00032,Server Pro v1,Hardware,Server,1387.35,662.66,True
+PROD-00033,Server Standard v2,Hardware,Server,708.42,418.71,True
+PROD-00034,Server Pro v3,Hardware,Server,1820.84,874.97,True
+PROD-00035,Server Standard v4,Hardware,Server,224.7,105.93,True
+PROD-00036,Server Pro v5,Hardware,Server,2545.48,1030.69,True
+PROD-00037,Printer Pro v1,Hardware,Printer,2678.64,1106.29,True
+PROD-00038,Printer Standard v2,Hardware,Printer,1267.21,689.88,True
+PROD-00039,Printer Pro v3,Hardware,Printer,1579.7,904.07,True
+PROD-00040,Printer Standard v4,Hardware,Printer,1169.92,517.49,True
+PROD-00041,Printer Pro v5,Hardware,Printer,2688.46,1253.07,True
+PROD-00042,Printer Standard v6,Hardware,Printer,1645.15,712.66,True
+PROD-00043,Network Switch Pro v1,Hardware,Network Switch,326.47,167.58,True
+PROD-00044,Network Switch Standard v2,Hardware,Network Switch,1079.42,429.64,True
+PROD-00045,Network Switch Pro v3,Hardware,Network Switch,2067.84,1020.76,True
+PROD-00046,Consulting Pro v1,Services,Consulting,6225.01,2465.94,True
+PROD-00047,Consulting Standard v2,Services,Consulting,3095.43,1399.9,True
+PROD-00048,Consulting Pro v3,Services,Consulting,7142.81,3640.55,True
+PROD-00049,Consulting Standard v4,Services,Consulting,5556.23,3012.05,True
+PROD-00050,Consulting Pro v5,Services,Consulting,7700.41,3884.58,True
+PROD-00051,Consulting Standard v6,Services,Consulting,7976.41,3458.3,True
+PROD-00052,Consulting Pro v7,Services,Consulting,8871.87,4469.01,True
+PROD-00053,Training Pro v1,Services,Training,2575.16,1250.51,True
+PROD-00054,Training Standard v2,Services,Training,4025.56,2110.9,True
+PROD-00055,Training Pro v3,Services,Training,5020.04,2806.34,True
+PROD-00056,Training Standard v4,Services,Training,6941.69,3617.56,True
+PROD-00057,Training Pro v5,Services,Training,2562.98,1527.69,True
+PROD-00058,Training Standard v6,Services,Training,8495.91,4649.4,True
+PROD-00059,Training Pro v7,Services,Training,3637.04,1759.99,True
+PROD-00060,Support Pro v1,Services,Support,5615.52,2170.24,True
+PROD-00061,Support Standard v2,Services,Support,5753.86,2947.01,True
+PROD-00062,Support Pro v3,Services,Support,4206.86,1996.73,True
+PROD-00063,Support Standard v4,Services,Support,8818.71,3325.89,True
+PROD-00064,Implementation Pro v1,Services,Implementation,1272.16,725.25,True
+PROD-00065,Implementation Standard v2,Services,Implementation,989.25,483.48,True
+PROD-00066,Implementation Pro v3,Services,Implementation,7907.26,2998.5,True
+PROD-00067,Migration Pro v1,Services,Migration,898.53,467.85,True
+PROD-00068,Migration Standard v2,Services,Migration,3420.77,1675.66,True
+PROD-00069,Migration Pro v3,Services,Migration,9360.96,3992.12,True
+PROD-00070,Migration Standard v4,Services,Migration,961.96,499.17,True
+PROD-00071,Keyboard Pro v1,Accessories,Keyboard,288.2,112.24,True
+PROD-00072,Keyboard Standard v2,Accessories,Keyboard,129.8,72.82,True
+PROD-00073,Keyboard Pro v3,Accessories,Keyboard,245.92,124.49,True
+PROD-00074,Keyboard Standard v4,Accessories,Keyboard,95.42,40.17,True
+PROD-00075,Mouse Pro v1,Accessories,Mouse,278.12,109.37,True
+PROD-00076,Mouse Standard v2,Accessories,Mouse,180.41,89.5,True
+PROD-00077,Mouse Pro v3,Accessories,Mouse,123.49,54.1,True
+PROD-00078,Mouse Standard v4,Accessories,Mouse,207.2,92.64,True
+PROD-00079,Headset Pro v1,Accessories,Headset,152.06,63.44,True
+PROD-00080,Headset Standard v2,Accessories,Headset,35.69,16.14,True
+PROD-00081,Headset Pro v3,Accessories,Headset,34.73,16.93,True
+PROD-00082,Headset Standard v4,Accessories,Headset,106.04,51.26,True
+PROD-00083,Headset Pro v5,Accessories,Headset,57.6,33.59,True
+PROD-00084,Headset Standard v6,Accessories,Headset,270.47,107.51,True
+PROD-00085,Webcam Pro v1,Accessories,Webcam,191.78,71.71,True
+PROD-00086,Webcam Standard v2,Accessories,Webcam,119.28,49.24,True
+PROD-00087,Webcam Pro v3,Accessories,Webcam,276.34,155.62,True
+PROD-00088,Webcam Standard v4,Accessories,Webcam,182.35,87.55,True
+PROD-00089,Webcam Pro v5,Accessories,Webcam,280.6,163.62,True
+PROD-00090,Webcam Standard v6,Accessories,Webcam,291.41,111.13,True
+PROD-00091,Webcam Pro v7,Accessories,Webcam,64.96,33.72,True
+PROD-00092,Docking Station Pro v1,Accessories,Docking Station,37.35,21.37,True
+PROD-00093,Docking Station Standard v2,Accessories,Docking Station,263.28,115.67,True
+PROD-00094,Docking Station Pro v3,Accessories,Docking Station,269.49,134.32,True
+PROD-00095,Docking Station Standard v4,Accessories,Docking Station,245.65,112.23,True
+PROD-00096,Docking Station Pro v5,Accessories,Docking Station,51.75,23.72,True
+PROD-00097,Docking Station Standard v6,Accessories,Docking Station,148.04,72.21,True
+PROD-00098,Docking Station Pro v7,Accessories,Docking Station,49.56,29.63,True

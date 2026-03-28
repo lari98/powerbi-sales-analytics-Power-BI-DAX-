@@ -1,0 +1,122 @@
+// ============================================================
+// TIME INTELLIGENCE DAX MEASURES
+// YTD, QTD, MTD, YoY, MoM, Running Totals, Moving Averages
+// ============================================================
+
+// --- Year-to-Date ---
+
+Revenue YTD =
+TOTALYTD([Total Revenue], dim_date[Date])
+
+Profit YTD =
+TOTALYTD([Gross Profit], dim_date[Date])
+
+Orders YTD =
+TOTALYTD([Total Orders], dim_date[Date])
+
+
+// --- Quarter-to-Date ---
+
+Revenue QTD =
+TOTALQTD([Total Revenue], dim_date[Date])
+
+
+// --- Month-to-Date ---
+
+Revenue MTD =
+TOTALMTD([Total Revenue], dim_date[Date])
+
+
+// --- Previous Period Comparisons ---
+
+Revenue Previous Year =
+CALCULATE([Total Revenue], SAMEPERIODLASTYEAR(dim_date[Date]))
+
+Revenue YoY Growth % =
+VAR CurrentRevenue = [Total Revenue]
+VAR PreviousRevenue = [Revenue Previous Year]
+RETURN
+DIVIDE(CurrentRevenue - PreviousRevenue, PreviousRevenue, 0)
+
+Revenue Previous Month =
+CALCULATE([Total Revenue], PREVIOUSMONTH(dim_date[Date]))
+
+Revenue MoM Growth % =
+VAR CurrentRevenue = [Total Revenue]
+VAR PreviousRevenue = [Revenue Previous Month]
+RETURN
+DIVIDE(CurrentRevenue - PreviousRevenue, PreviousRevenue, 0)
+
+Revenue Previous Quarter =
+CALCULATE([Total Revenue], PREVIOUSQUARTER(dim_date[Date]))
+
+Revenue QoQ Growth % =
+VAR CurrentRevenue = [Total Revenue]
+VAR PreviousRevenue = [Revenue Previous Quarter]
+RETURN
+DIVIDE(CurrentRevenue - PreviousRevenue, PreviousRevenue, 0)
+
+
+// --- Running Totals ---
+
+Running Total Revenue =
+CALCULATE(
+    [Total Revenue],
+    FILTER(
+        ALL(dim_date[Date]),
+        dim_date[Date] <= MAX(dim_date[Date])
+    )
+)
+
+Running Total Revenue in Year =
+CALCULATE(
+    [Total Revenue],
+    FILTER(
+        ALL(dim_date),
+        dim_date[Date] <= MAX(dim_date[Date])
+        && dim_date[Year] = MAX(dim_date[Year])
+    )
+)
+
+
+// --- Moving Averages ---
+
+Revenue 3-Month Moving Avg =
+AVERAGEX(
+    DATESINPERIOD(dim_date[Date], MAX(dim_date[Date]), -3, MONTH),
+    [Total Revenue]
+)
+
+Revenue 12-Month Moving Avg =
+AVERAGEX(
+    DATESINPERIOD(dim_date[Date], MAX(dim_date[Date]), -12, MONTH),
+    [Total Revenue]
+)
+
+
+// --- Period over Period ---
+
+Revenue Same Period Last Year =
+CALCULATE(
+    [Total Revenue],
+    DATEADD(dim_date[Date], -1, YEAR)
+)
+
+YTD vs Previous YTD =
+VAR CurrentYTD = [Revenue YTD]
+VAR PreviousYTD = CALCULATE([Revenue YTD], SAMEPERIODLASTYEAR(dim_date[Date]))
+RETURN
+DIVIDE(CurrentYTD - PreviousYTD, PreviousYTD, 0)
+
+
+// --- Daily/Weekly Averages ---
+
+Avg Daily Revenue =
+DIVIDE(
+    [Total Revenue],
+    DISTINCTCOUNT(dim_date[Date]),
+    0
+)
+
+Avg Weekly Revenue =
+[Avg Daily Revenue] * 7
